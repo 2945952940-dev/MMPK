@@ -139,6 +139,25 @@ python test.py --checkpoints_folder mmpk
 
 This script will load all 10 trained MMPK models and generate averaged predictions for the compounds. The predicted values of each PK parameter for each compound and the overall metrics will be saved under the `results/investigational/` and `results/2024/` directories, respectively.
 
+## Citation
+
+```bibtex
+@article{li2025mmpk,
+  title={MMPK: A Multimodal Deep Learning Framework to Predict Human Oral Pharmacokinetic Parameters},
+  author={Li, Xiang and Zhan, Meiling and Fang, Jiaojiao and Liu, Guixia and Tang, Yun and Li, Weihua},
+  journal={Journal of Medicinal Chemistry},
+  year={2025},
+  publisher={American Chemical Society},
+  doi={10.1021/acs.jmedchem.5c01522}
+}
+```
+
 ## License
 
 This project is licensed under the [MIT License](LICENSE).
+
+## About
+
+This project is developed by the **Laboratory of Molecular Modeling and Design (LMMD)** at the School of Pharmacy, East China University of Science and Technology (ECUST).
+
+To learn more about about our research projects, publications, and other tools, please visit our [website](https://lmmd.ecust.edu.cn/).
