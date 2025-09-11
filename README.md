@@ -147,6 +147,9 @@ This script will load all 10 trained MMPK models and generate averaged predictio
   author={Li, Xiang and Zhan, Meiling and Fang, Jiaojiao and Liu, Guixia and Tang, Yun and Li, Weihua},
   journal={Journal of Medicinal Chemistry},
   year={2025},
+  volume={68},
+  number={15},
+  pages={16678--16690},
   publisher={American Chemical Society},
   doi={10.1021/acs.jmedchem.5c01522}
 }
